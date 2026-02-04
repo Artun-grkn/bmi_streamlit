@@ -1,14 +1,10 @@
-import streamlit as st 
-import math 
+import streamlit as st
 
-# titel
-st.title("mijn eerste streamlit app")
+st.title("BMI calculator")
 
-# tekst
-st.write("welkom bereken hier het kwadraat van een getal")
+lengte = st.slider("Lengte (meter)", 0.5, 2.5)
+gewicht = st.slider("Gewicht (kg)", 1, 120)
 
-# slider
-x = st.slider("kies een getal",0,100)
+bmi = gewicht / (lengte ** 2)
+st.write(f"BMI: **{bmi:.1f}**")
 
-# output
-st.write(f"het kwadraat van {x} is {x**2}")
